@@ -1,0 +1,7 @@
+print("Somar os numeros de 1 a 10")
+print("1. SOMA = 0")
+print("2. CONTADOR = 1")
+print("3. enquanto CONTADOR for menor ou igual a 10, repetir os passos 4 a 5")
+print("4. SOMA = SOMA + CONTADOR")
+print("5. CONTADOR = CONTADOR + 1")
+print("6. mostrar o valor de SOMA")

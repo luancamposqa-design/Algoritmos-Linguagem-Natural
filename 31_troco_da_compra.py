@@ -1,0 +1,7 @@
+print("Calcular o troco de uma compra")
+print("1. ler o valor da compra")
+print("2. ler o valor pago")
+print("3. se o valor pago e menor que o valor da compra, entao mostrar que o pagamento e insuficiente e quanto falta pagar (valor da compra - valor pago)")
+print("4. senao, se o valor pago e igual ao valor da compra, entao mostrar que nao tem troco")
+print("5. senao, calcular TROCO = valor pago - valor da compra")
+print("6. mostrar o TROCO")

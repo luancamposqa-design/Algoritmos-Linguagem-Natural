@@ -1,0 +1,6 @@
+print("Resolver uma equacao do 1o grau")
+print("1. ler o valor de A")
+print("2. ler o valor de B")
+print("3. se A e diferente de 0, entao calcular X = -B / A e mostrar o valor de X")
+print("4. senao, se B e igual a 0, entao mostrar que tem infinitas solucoes")
+print("5. senao, mostrar que nao tem solucao")

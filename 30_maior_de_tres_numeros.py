@@ -1,0 +1,8 @@
+print("Achar o maior de tres numeros")
+print("1. ler o numero A")
+print("2. ler o numero B")
+print("3. ler o numero C")
+print("4. MAIOR = A")
+print("5. se B e maior que MAIOR, entao MAIOR = B")
+print("6. se C e maior que MAIOR, entao MAIOR = C")
+print("7. mostrar o valor de MAIOR")

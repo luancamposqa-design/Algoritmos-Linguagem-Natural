@@ -1,0 +1,6 @@
+print("Verificar se um ano e bissexto")
+print("1. ler o ano")
+print("2. se o ano e divisivel por 400, entao mostrar que e bissexto")
+print("3. senao, se o ano e divisivel por 100, entao mostrar que nao e bissexto")
+print("4. senao, se o ano e divisivel por 4, entao mostrar que e bissexto")
+print("5. senao, mostrar que nao e bissexto")

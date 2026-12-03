@@ -1,0 +1,6 @@
+print("Fazer a contagem regressiva de um foguete")
+print("1. TEMPO = 10")
+print("2. enquanto TEMPO for maior ou igual a 1, repetir os passos 3 a 4")
+print("3. mostrar o valor de TEMPO")
+print("4. TEMPO = TEMPO - 1")
+print("5. mostrar Lancar!")

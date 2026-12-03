@@ -1,0 +1,6 @@
+print("Verificar se um numero e par")
+print("1. ler o numero inteiro N")
+print("2. calcular o resto da divisao de N por 2")
+print("3. guardar o resultado em RESTO")
+print("4. se RESTO e igual a 0, entao mostrar que o numero e par")
+print("5. senao, mostrar que o numero e impar")

@@ -1,0 +1,7 @@
+print("Mostrar a tabuada de um numero")
+print("1. ler o numero N")
+print("2. CONTADOR = 1")
+print("3. enquanto CONTADOR for menor ou igual a 10, repetir os passos 4 a 6")
+print("4. RESULTADO = N x CONTADOR")
+print("5. mostrar N x CONTADOR = RESULTADO")
+print("6. CONTADOR = CONTADOR + 1")

@@ -1,0 +1,7 @@
+print("Calcular a media de um aluno")
+print("1. ler a nota1")
+print("2. ler a nota2")
+print("3. calcular MEDIA = (nota1 + nota2) / 2")
+print("4. se MEDIA e maior ou igual a 7, entao mostrar aprovado")
+print("5. senao, se MEDIA e maior ou igual a 4, entao mostrar recuperacao")
+print("6. senao, mostrar reprovado")
